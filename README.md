@@ -122,3 +122,5 @@ This will install the dependencies.
 ## HELP! It broke
 
 It's probably because of puppeteer dependencies. Make sure you have them all installed. I included a bunch of dependency scripts tailed to Debian (which may work on other Linuxes, but your mileage may encounter variability). 
+
+[Evaluate BrowserBox](https://browserbox.io/go/gh-puppetromium-readme?to=evaluate).
